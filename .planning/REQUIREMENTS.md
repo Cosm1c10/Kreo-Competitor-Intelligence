@@ -77,13 +77,13 @@
 
 ## v2 Requirements
 
-### Phase 2 — On-Demand Refresh
+### Phase 5 — On-Demand Refresh
 
 - **OD-01**: Express API service on Railway accepting product ID + platform, triggering live Firecrawl scrape, writing to Supabase, returning success within 15 seconds
 - **OD-02**: Dashboard refresh button on each product card and detail page showing per-card loading indicator without blocking rest of dashboard
 - **OD-03**: On-demand API protected by API key header injected as build-time environment variable, never in browser-accessible JS
 
-### Phase 3 — MCP Server
+### Phase 6 — MCP Server
 
 - **MCP-01**: MCP server on Railway (sixth service) built on official Firecrawl MCP server base
 - **MCP-02**: `get-category-competitors` tool — returns current state of all products in a category
@@ -108,22 +108,68 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| INFRA-01 to INFRA-05 | Phase 1 | Pending |
-| REG-01 to REG-03 | Phase 1 | Pending |
-| SCRAP-01 to SCRAP-10 | Phase 1 | Pending |
-| EDGE-01 to EDGE-08 | Phase 1 | Pending |
-| DATA-01 to DATA-04 | Phase 1 | Pending |
-| ALERT-01 to ALERT-06 | Phase 1 | Pending |
-| DASH-01 to DASH-06 | Phase 1 | Pending |
-| INTEL-01 to INTEL-04 | Phase 1 | Pending |
-| OD-01 to OD-03 | Phase 2 | Pending |
-| MCP-01 to MCP-07 | Phase 3 | Pending |
+| INFRA-01 | Phase 1 — Infrastructure & Registry | Pending |
+| INFRA-02 | Phase 1 — Infrastructure & Registry | Pending |
+| INFRA-03 | Phase 1 — Infrastructure & Registry | Pending |
+| INFRA-04 | Phase 1 — Infrastructure & Registry | Pending |
+| INFRA-05 | Phase 1 — Infrastructure & Registry | Pending |
+| REG-01 | Phase 1 — Infrastructure & Registry | Pending |
+| REG-02 | Phase 1 — Infrastructure & Registry | Pending |
+| REG-03 | Phase 1 — Infrastructure & Registry | Pending |
+| DATA-01 | Phase 1 — Infrastructure & Registry | Pending |
+| DATA-02 | Phase 1 — Infrastructure & Registry | Pending |
+| DATA-03 | Phase 1 — Infrastructure & Registry | Pending |
+| DATA-04 | Phase 1 — Infrastructure & Registry | Pending |
+| SCRAP-01 | Phase 2 — Scraper Core | Pending |
+| SCRAP-02 | Phase 2 — Scraper Core | Pending |
+| SCRAP-03 | Phase 2 — Scraper Core | Pending |
+| SCRAP-04 | Phase 2 — Scraper Core | Pending |
+| SCRAP-05 | Phase 2 — Scraper Core | Pending |
+| SCRAP-06 | Phase 2 — Scraper Core | Pending |
+| SCRAP-07 | Phase 2 — Scraper Core | Pending |
+| SCRAP-08 | Phase 2 — Scraper Core | Pending |
+| SCRAP-09 | Phase 2 — Scraper Core | Pending |
+| SCRAP-10 | Phase 2 — Scraper Core | Pending |
+| DASH-01 | Phase 3 — Dashboard | Pending |
+| DASH-02 | Phase 3 — Dashboard | Pending |
+| DASH-03 | Phase 3 — Dashboard | Pending |
+| DASH-04 | Phase 3 — Dashboard | Pending |
+| DASH-05 | Phase 3 — Dashboard | Pending |
+| DASH-06 | Phase 3 — Dashboard | Pending |
+| INTEL-01 | Phase 3 — Dashboard | Pending |
+| INTEL-02 | Phase 3 — Dashboard | Pending |
+| INTEL-03 | Phase 3 — Dashboard | Pending |
+| INTEL-04 | Phase 3 — Dashboard | Pending |
+| ALERT-01 | Phase 4 — Alerting & Hardening | Pending |
+| ALERT-02 | Phase 4 — Alerting & Hardening | Pending |
+| ALERT-03 | Phase 4 — Alerting & Hardening | Pending |
+| ALERT-04 | Phase 4 — Alerting & Hardening | Pending |
+| ALERT-05 | Phase 4 — Alerting & Hardening | Pending |
+| ALERT-06 | Phase 4 — Alerting & Hardening | Pending |
+| EDGE-01 | Phase 4 — Alerting & Hardening | Pending |
+| EDGE-02 | Phase 4 — Alerting & Hardening | Pending |
+| EDGE-03 | Phase 4 — Alerting & Hardening | Pending |
+| EDGE-04 | Phase 4 — Alerting & Hardening | Pending |
+| EDGE-05 | Phase 4 — Alerting & Hardening | Pending |
+| EDGE-06 | Phase 4 — Alerting & Hardening | Pending |
+| EDGE-07 | Phase 4 — Alerting & Hardening | Pending |
+| EDGE-08 | Phase 4 — Alerting & Hardening | Pending |
+| OD-01 | Phase 5 — On-Demand Refresh | Pending |
+| OD-02 | Phase 5 — On-Demand Refresh | Pending |
+| OD-03 | Phase 5 — On-Demand Refresh | Pending |
+| MCP-01 | Phase 6 — MCP Server | Pending |
+| MCP-02 | Phase 6 — MCP Server | Pending |
+| MCP-03 | Phase 6 — MCP Server | Pending |
+| MCP-04 | Phase 6 — MCP Server | Pending |
+| MCP-05 | Phase 6 — MCP Server | Pending |
+| MCP-06 | Phase 6 — MCP Server | Pending |
+| MCP-07 | Phase 6 — MCP Server | Pending |
 
 **Coverage:**
-- v1 requirements: 44 total
-- Mapped to phases: 44
+- Total requirements: 51 (44 v1 + 7 MCP/OD)
+- Mapped to phases: 51
 - Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-03-31*
-*Last updated: 2026-03-31 after initialization from PRD.md*
+*Last updated: 2026-03-31 — traceability updated to reflect 6-phase ROADMAP.md structure*
