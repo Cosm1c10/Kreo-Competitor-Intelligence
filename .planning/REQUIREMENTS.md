@@ -15,9 +15,9 @@
 
 ### Product Registry
 
-- [ ] **REG-01**: Product registry config file containing all tracked products with unique internal ID, human-readable name, brand, category, own-brand/competitor flag, price tier, and platform URLs
-- [ ] **REG-02**: Adding a new product requires only editing the registry file — no schema changes, no code changes
-- [ ] **REG-03**: Initial registry populated with Kreo own-brand products and direct competitors across all 7 categories
+- [x] **REG-01**: Product registry config file containing all tracked products with unique internal ID, human-readable name, brand, category, own-brand/competitor flag, price tier, and platform URLs
+- [x] **REG-02**: Adding a new product requires only editing the registry file — no schema changes, no code changes
+- [x] **REG-03**: Initial registry populated with Kreo own-brand products and direct competitors across all 7 categories
 
 ### Scraper Core
 
@@ -113,9 +113,9 @@
 | INFRA-03 | Phase 1 — Infrastructure & Registry | Pending |
 | INFRA-04 | Phase 1 — Infrastructure & Registry | Pending |
 | INFRA-05 | Phase 1 — Infrastructure & Registry | Pending |
-| REG-01 | Phase 1 — Infrastructure & Registry | Pending |
-| REG-02 | Phase 1 — Infrastructure & Registry | Pending |
-| REG-03 | Phase 1 — Infrastructure & Registry | Pending |
+| REG-01 | Phase 1 — Infrastructure & Registry | Complete |
+| REG-02 | Phase 1 — Infrastructure & Registry | Complete |
+| REG-03 | Phase 1 — Infrastructure & Registry | Complete |
 | DATA-01 | Phase 1 — Infrastructure & Registry | Pending |
 | DATA-02 | Phase 1 — Infrastructure & Registry | Pending |
 | DATA-03 | Phase 1 — Infrastructure & Registry | Pending |
