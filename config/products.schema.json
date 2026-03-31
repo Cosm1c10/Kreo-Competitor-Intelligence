@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kreo Product Registry",
+  "description": "Product registry for competitor intelligence tracking. Edit products.json to add/remove products — no code changes needed.",
+  "type": "object",
+  "required": ["products"],
+  "properties": {
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slug", "name", "brand", "category", "is_own_brand", "price_tier"],
+        "properties": {
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$",
+            "description": "Unique internal ID, lowercase kebab-case, never changes"
+          },
+          "name": { "type": "string", "minLength": 1 },
+          "brand": { "type": "string", "minLength": 1 },
+          "category": {
+            "type": "string",
+            "enum": ["mouse", "keyboard", "headset", "mousepad", "webcam", "microphone", "controller"]
+          },
+          "is_own_brand": { "type": "boolean" },
+          "price_tier": {
+            "type": "string",
+            "enum": ["budget", "mid", "premium"]
+          },
+          "amazon_asin": { "type": "string", "pattern": "^B[A-Z0-9]{9}$" },
+          "flipkart_url": { "type": "string", "format": "uri" },
+          "d2c_url": { "type": "string", "format": "uri" }
+        },
+        "additionalProperties": false,
+        "anyOf": [
+          { "required": ["amazon_asin"] },
+          { "required": ["flipkart_url"] },
+          { "required": ["d2c_url"] }
+        ]
+      }
+    }
+  }
+}

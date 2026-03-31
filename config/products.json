@@ -1,0 +1,510 @@
+{
+  "products": [
+    {
+      "slug": "kreo-owl-wireless-mouse",
+      "name": "Kreo Owl Wireless Gaming Mouse",
+      "brand": "Kreo",
+      "category": "mouse",
+      "is_own_brand": true,
+      "price_tier": "budget",
+      "amazon_asin": "B0CW2QXKP9",
+      "flipkart_url": "https://www.flipkart.com/kreo-owl-wireless-gaming-mouse/p/itm123owl001",
+      "d2c_url": "https://www.kreo.in/products/owl-wireless-mouse"
+    },
+    {
+      "slug": "kreo-falcon-gaming-mouse",
+      "name": "Kreo Falcon Wired Gaming Mouse",
+      "brand": "Kreo",
+      "category": "mouse",
+      "is_own_brand": true,
+      "price_tier": "budget",
+      "amazon_asin": "B0CW2RXMP1",
+      "flipkart_url": "https://www.flipkart.com/kreo-falcon-wired-gaming-mouse/p/itm123falcon001",
+      "d2c_url": "https://www.kreo.in/products/falcon-gaming-mouse"
+    },
+    {
+      "slug": "logitech-g102-lightsync",
+      "name": "Logitech G102 Lightsync Gaming Mouse",
+      "brand": "Logitech",
+      "category": "mouse",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B07R4B9GBK",
+      "flipkart_url": "https://www.flipkart.com/logitech-g102-lightsync-wired-optical-gaming-mouse/p/itmfgcn3acpxhwfp",
+      "d2c_url": "https://www.logitechg.com/en-in/products/gaming-mice/g102-lightsync-rgb-gaming-mouse.html"
+    },
+    {
+      "slug": "logitech-g304-wireless",
+      "name": "Logitech G304 Lightspeed Wireless Gaming Mouse",
+      "brand": "Logitech",
+      "category": "mouse",
+      "is_own_brand": false,
+      "price_tier": "mid",
+      "amazon_asin": "B07CMS5Q6B",
+      "flipkart_url": "https://www.flipkart.com/logitech-g304-lightspeed-wireless-gaming-mouse/p/itmff5dhyvhhfkxk",
+      "d2c_url": "https://www.logitechg.com/en-in/products/gaming-mice/g304-lightspeed-wireless-gaming-mouse.html"
+    },
+    {
+      "slug": "razer-deathadder-v3",
+      "name": "Razer DeathAdder V3 Wired Gaming Mouse",
+      "brand": "Razer",
+      "category": "mouse",
+      "is_own_brand": false,
+      "price_tier": "premium",
+      "amazon_asin": "B0B5BPQ2CW",
+      "flipkart_url": "https://www.flipkart.com/razer-deathadder-v3-wired-optical-gaming-mouse/p/itm8a7934f4ab2be",
+      "d2c_url": "https://www.razer.com/in-en/gaming-mice/razer-deathadder-v3"
+    },
+    {
+      "slug": "razer-viper-mini",
+      "name": "Razer Viper Mini Wired Gaming Mouse",
+      "brand": "Razer",
+      "category": "mouse",
+      "is_own_brand": false,
+      "price_tier": "mid",
+      "amazon_asin": "B084G5YS7Q",
+      "flipkart_url": "https://www.flipkart.com/razer-viper-mini-wired-optical-gaming-mouse/p/itmf32df36c4a2e2",
+      "d2c_url": "https://www.razer.com/in-en/gaming-mice/razer-viper-mini"
+    },
+    {
+      "slug": "hyperx-pulsefire-haste",
+      "name": "HyperX Pulsefire Haste Wired Gaming Mouse",
+      "brand": "HyperX",
+      "category": "mouse",
+      "is_own_brand": false,
+      "price_tier": "mid",
+      "amazon_asin": "B08XM4K2TF",
+      "flipkart_url": "https://www.flipkart.com/hyperx-pulsefire-haste-wired-optical-gaming-mouse/p/itm73e20b5f05e4f",
+      "d2c_url": "https://www.hyperxgaming.com/in/mice/pulsefire-haste-gaming-mouse"
+    },
+    {
+      "slug": "steelseries-rival-3",
+      "name": "SteelSeries Rival 3 Wired Gaming Mouse",
+      "brand": "SteelSeries",
+      "category": "mouse",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B082LKNLFT",
+      "flipkart_url": "https://www.flipkart.com/steelseries-rival-3-wired-optical-gaming-mouse/p/itm694c2f0a36f98",
+      "d2c_url": "https://in.steelseries.com/gaming-mice/rival-3"
+    },
+    {
+      "slug": "cosmic-byte-equinox",
+      "name": "Cosmic Byte Equinox Wired Gaming Mouse",
+      "brand": "Cosmic Byte",
+      "category": "mouse",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B07PD9NXHZ",
+      "flipkart_url": "https://www.flipkart.com/cosmic-byte-equinox-wired-optical-gaming-mouse/p/itmf9e9f80c3c89d"
+    },
+    {
+      "slug": "ant-esports-gm320",
+      "name": "Ant Esports GM320 RGB Optical Gaming Mouse",
+      "brand": "Ant Esports",
+      "category": "mouse",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B07MHNRTG6",
+      "flipkart_url": "https://www.flipkart.com/ant-esports-gm320-rgb-optical-gaming-mouse/p/itm7e21bac3adfe1"
+    },
+    {
+      "slug": "redgear-a-20",
+      "name": "RedGear A-20 Wired Gaming Mouse",
+      "brand": "RedGear",
+      "category": "mouse",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B07K44G7ZB",
+      "flipkart_url": "https://www.flipkart.com/redgear-a-20-gaming-mouse/p/itmf75e8b0c2c1e1"
+    },
+    {
+      "slug": "kreo-blaze-keyboard",
+      "name": "Kreo Blaze RGB Membrane Gaming Keyboard",
+      "brand": "Kreo",
+      "category": "keyboard",
+      "is_own_brand": true,
+      "price_tier": "budget",
+      "amazon_asin": "B0CW2TXKR3",
+      "flipkart_url": "https://www.flipkart.com/kreo-blaze-rgb-gaming-keyboard/p/itm123blaze001",
+      "d2c_url": "https://www.kreo.in/products/blaze-keyboard"
+    },
+    {
+      "slug": "cosmic-byte-cb-gk-18-firefly",
+      "name": "Cosmic Byte CB-GK-18 Firefly RGB Gaming Keyboard",
+      "brand": "Cosmic Byte",
+      "category": "keyboard",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B07WGYVJ4H",
+      "flipkart_url": "https://www.flipkart.com/cosmic-byte-cb-gk-18-firefly-rgb-backlit-membrane-gaming-keyboard/p/itm2bc65e4c4e37a"
+    },
+    {
+      "slug": "ant-esports-mk1000",
+      "name": "Ant Esports MK1000 Multicolour Backlit Gaming Keyboard",
+      "brand": "Ant Esports",
+      "category": "keyboard",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B07CTGND3F",
+      "flipkart_url": "https://www.flipkart.com/ant-esports-mk1000-multicolour-backlit-gaming-keyboard/p/itmf3e8ce54e4e2f"
+    },
+    {
+      "slug": "redgear-shadow-blade",
+      "name": "RedGear Shadow Blade Wired Backlit Gaming Keyboard",
+      "brand": "RedGear",
+      "category": "keyboard",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B07GC9RHMX",
+      "flipkart_url": "https://www.flipkart.com/redgear-shadow-blade-wired-backlit-gaming-keyboard/p/itm6c57e7a9f4d27"
+    },
+    {
+      "slug": "hyperx-alloy-origins",
+      "name": "HyperX Alloy Origins Mechanical Gaming Keyboard",
+      "brand": "HyperX",
+      "category": "keyboard",
+      "is_own_brand": false,
+      "price_tier": "premium",
+      "amazon_asin": "B07T3QLQJB",
+      "flipkart_url": "https://www.flipkart.com/hyperx-alloy-origins-mechanical-gaming-keyboard/p/itm0b63b8e4e4d43",
+      "d2c_url": "https://www.hyperxgaming.com/in/keyboards/alloy-origins-mechanical-gaming-keyboard"
+    },
+    {
+      "slug": "razer-blackwidow-v3",
+      "name": "Razer BlackWidow V3 Mechanical Gaming Keyboard",
+      "brand": "Razer",
+      "category": "keyboard",
+      "is_own_brand": false,
+      "price_tier": "premium",
+      "amazon_asin": "B08PNSDPJD",
+      "flipkart_url": "https://www.flipkart.com/razer-blackwidow-v3-mechanical-gaming-keyboard/p/itm5d4e9a14a4c76",
+      "d2c_url": "https://www.razer.com/in-en/gaming-keyboards/razer-blackwidow-v3"
+    },
+    {
+      "slug": "logitech-g213-prodigy",
+      "name": "Logitech G213 Prodigy Gaming Keyboard",
+      "brand": "Logitech",
+      "category": "keyboard",
+      "is_own_brand": false,
+      "price_tier": "mid",
+      "amazon_asin": "B01LY57ABX",
+      "flipkart_url": "https://www.flipkart.com/logitech-g213-prodigy-gaming-keyboard/p/itmf5ec2bb5e4c82",
+      "d2c_url": "https://www.logitechg.com/en-in/products/gaming-keyboards/g213-prodigy-gaming-keyboard.html"
+    },
+    {
+      "slug": "tvs-gold-bharat",
+      "name": "TVS Gold Bharat Mechanical Keyboard",
+      "brand": "TVS",
+      "category": "keyboard",
+      "is_own_brand": false,
+      "price_tier": "mid",
+      "amazon_asin": "B01NCPMGWG",
+      "flipkart_url": "https://www.flipkart.com/tvs-gold-bharat-mechanical-keyboard/p/itmf9b8a40c7e4b3"
+    },
+    {
+      "slug": "kreo-spider-headset",
+      "name": "Kreo Spider RGB 7.1 Gaming Headset",
+      "brand": "Kreo",
+      "category": "headset",
+      "is_own_brand": true,
+      "price_tier": "budget",
+      "amazon_asin": "B0CW2VXKQ7",
+      "flipkart_url": "https://www.flipkart.com/kreo-spider-rgb-gaming-headset/p/itm123spider001",
+      "d2c_url": "https://www.kreo.in/products/spider-headset"
+    },
+    {
+      "slug": "cosmic-byte-gs410",
+      "name": "Cosmic Byte GS410 Headset with Mic",
+      "brand": "Cosmic Byte",
+      "category": "headset",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B079GG3HST",
+      "flipkart_url": "https://www.flipkart.com/cosmic-byte-gs410-headset-mic/p/itm4a7e9c7f4c98e"
+    },
+    {
+      "slug": "hyperx-cloud-stinger",
+      "name": "HyperX Cloud Stinger Gaming Headset",
+      "brand": "HyperX",
+      "category": "headset",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B01LW6WXNL",
+      "flipkart_url": "https://www.flipkart.com/hyperx-cloud-stinger-gaming-headset/p/itmf3a9e4d5e4c72",
+      "d2c_url": "https://www.hyperxgaming.com/in/headsets/cloud-stinger-gaming-headset"
+    },
+    {
+      "slug": "razer-kraken-x",
+      "name": "Razer Kraken X Ultralight Gaming Headset",
+      "brand": "Razer",
+      "category": "headset",
+      "is_own_brand": false,
+      "price_tier": "mid",
+      "amazon_asin": "B07PJLVXK4",
+      "flipkart_url": "https://www.flipkart.com/razer-kraken-x-ultralight-gaming-headset/p/itm5b2e3c6e4d55",
+      "d2c_url": "https://www.razer.com/in-en/gaming-headsets/razer-kraken-x"
+    },
+    {
+      "slug": "logitech-g335",
+      "name": "Logitech G335 Wired Gaming Headset",
+      "brand": "Logitech",
+      "category": "headset",
+      "is_own_brand": false,
+      "price_tier": "mid",
+      "amazon_asin": "B08XBP1RZD",
+      "flipkart_url": "https://www.flipkart.com/logitech-g335-wired-gaming-headset/p/itmf4a8e5d6e4d44",
+      "d2c_url": "https://www.logitechg.com/en-in/products/gaming-audio/g335-wired-gaming-headset.html"
+    },
+    {
+      "slug": "ant-esports-h630",
+      "name": "Ant Esports H630 Pro Headset",
+      "brand": "Ant Esports",
+      "category": "headset",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B08WY68K5T",
+      "flipkart_url": "https://www.flipkart.com/ant-esports-h630-pro-headset/p/itmf2b7e4c5e4c33"
+    },
+    {
+      "slug": "redgear-cosmo-71",
+      "name": "RedGear Cosmo 7.1 USB Gaming Headset",
+      "brand": "RedGear",
+      "category": "headset",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B07DHM9BMG",
+      "flipkart_url": "https://www.flipkart.com/redgear-cosmo-7-1-usb-gaming-headset/p/itmf1c6e3b4e4b22"
+    },
+    {
+      "slug": "kreo-vega-mousepad",
+      "name": "Kreo Vega Extended Gaming Mousepad",
+      "brand": "Kreo",
+      "category": "mousepad",
+      "is_own_brand": true,
+      "price_tier": "budget",
+      "amazon_asin": "B0CW2WYKR5",
+      "flipkart_url": "https://www.flipkart.com/kreo-vega-extended-gaming-mousepad/p/itm123vega001",
+      "d2c_url": "https://www.kreo.in/products/vega-mousepad"
+    },
+    {
+      "slug": "ant-esports-mp200",
+      "name": "Ant Esports MP200 Extended Gaming Mouse Pad",
+      "brand": "Ant Esports",
+      "category": "mousepad",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B07BRKRQHH",
+      "flipkart_url": "https://www.flipkart.com/ant-esports-mp200-extended-gaming-mouse-pad/p/itmf0e5e2a3e4a11"
+    },
+    {
+      "slug": "cosmic-byte-dwarf",
+      "name": "Cosmic Byte Dwarf Speed-Type Gaming Mouse Pad",
+      "brand": "Cosmic Byte",
+      "category": "mousepad",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B083TR1S6X",
+      "flipkart_url": "https://www.flipkart.com/cosmic-byte-dwarf-speed-type-gaming-mouse-pad/p/itm9e8e2b4c4b99"
+    },
+    {
+      "slug": "steelseries-qck-medium",
+      "name": "SteelSeries QcK Medium Gaming Mouse Pad",
+      "brand": "SteelSeries",
+      "category": "mousepad",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B000UEZ36W",
+      "flipkart_url": "https://www.flipkart.com/steelseries-qck-medium-gaming-mouse-pad/p/itmf8d7e1a2e4a88",
+      "d2c_url": "https://in.steelseries.com/gaming-mousepads/qck-series"
+    },
+    {
+      "slug": "hyperx-fury-s-pro",
+      "name": "HyperX FURY S Pro Gaming Mouse Pad",
+      "brand": "HyperX",
+      "category": "mousepad",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B01MRZYE1O",
+      "flipkart_url": "https://www.flipkart.com/hyperx-fury-s-pro-gaming-mouse-pad/p/itmf7c6e0b1e4a77",
+      "d2c_url": "https://www.hyperxgaming.com/in/mousepads/fury-s-gaming-mousepad"
+    },
+    {
+      "slug": "logitech-g240",
+      "name": "Logitech G240 Cloth Gaming Mouse Pad",
+      "brand": "Logitech",
+      "category": "mousepad",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B00B2HT43W",
+      "flipkart_url": "https://www.flipkart.com/logitech-g240-cloth-gaming-mouse-pad/p/itmf6b5e9a0e4a66",
+      "d2c_url": "https://www.logitechg.com/en-in/products/gaming-mouse-pads/g240-cloth-gaming-mousepad.html"
+    },
+    {
+      "slug": "redgear-mp35",
+      "name": "RedGear MP35 Gaming Mousepad",
+      "brand": "RedGear",
+      "category": "mousepad",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B071DZZMLN",
+      "flipkart_url": "https://www.flipkart.com/redgear-mp35-gaming-mousepad/p/itmf5a4e8b9e4a55"
+    },
+    {
+      "slug": "logitech-c270-hd",
+      "name": "Logitech C270 HD Webcam",
+      "brand": "Logitech",
+      "category": "webcam",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B004FHO5Y6",
+      "flipkart_url": "https://www.flipkart.com/logitech-c270-hd-webcam/p/itmf4a3e7c8e4a44",
+      "d2c_url": "https://www.logitech.com/en-in/products/webcams/c270-hd-webcam.html"
+    },
+    {
+      "slug": "logitech-c920-hd-pro",
+      "name": "Logitech C920 HD Pro Webcam",
+      "brand": "Logitech",
+      "category": "webcam",
+      "is_own_brand": false,
+      "price_tier": "mid",
+      "amazon_asin": "B006JH8T3S",
+      "flipkart_url": "https://www.flipkart.com/logitech-c920-hd-pro-webcam/p/itmf3b2e6c7e4a33",
+      "d2c_url": "https://www.logitech.com/en-in/products/webcams/c920-pro-hd-webcam.html"
+    },
+    {
+      "slug": "razer-kiyo",
+      "name": "Razer Kiyo Streaming Webcam",
+      "brand": "Razer",
+      "category": "webcam",
+      "is_own_brand": false,
+      "price_tier": "mid",
+      "amazon_asin": "B074QDNRR3",
+      "flipkart_url": "https://www.flipkart.com/razer-kiyo-streaming-webcam/p/itmf2c1e5c6e4a22",
+      "d2c_url": "https://www.razer.com/in-en/streaming/razer-kiyo"
+    },
+    {
+      "slug": "hyperx-vision-s",
+      "name": "HyperX Vision S Webcam",
+      "brand": "HyperX",
+      "category": "webcam",
+      "is_own_brand": false,
+      "price_tier": "mid",
+      "amazon_asin": "B0BT9P6V4F",
+      "flipkart_url": "https://www.flipkart.com/hyperx-vision-s-webcam/p/itmf1d0e4c5e4a11",
+      "d2c_url": "https://www.hyperxgaming.com/in/webcams/hyperx-vision-s-webcam"
+    },
+    {
+      "slug": "ant-esports-wc2000",
+      "name": "Ant Esports WC2000 Web Camera",
+      "brand": "Ant Esports",
+      "category": "webcam",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B08DGFXVMR",
+      "flipkart_url": "https://www.flipkart.com/ant-esports-wc2000-web-camera/p/itmf0e9e3c4e4a00"
+    },
+    {
+      "slug": "hyperx-solocast",
+      "name": "HyperX SoloCast USB Condenser Microphone",
+      "brand": "HyperX",
+      "category": "microphone",
+      "is_own_brand": false,
+      "price_tier": "mid",
+      "amazon_asin": "B08TLK56VH",
+      "flipkart_url": "https://www.flipkart.com/hyperx-solocast-usb-condenser-microphone/p/itmf9e8e2b3e4f99",
+      "d2c_url": "https://www.hyperxgaming.com/in/microphones/solocast-usb-microphone"
+    },
+    {
+      "slug": "razer-seiren-mini",
+      "name": "Razer Seiren Mini USB Condenser Microphone",
+      "brand": "Razer",
+      "category": "microphone",
+      "is_own_brand": false,
+      "price_tier": "mid",
+      "amazon_asin": "B08M7G6W9V",
+      "flipkart_url": "https://www.flipkart.com/razer-seiren-mini-usb-condenser-microphone/p/itmf8d7e1a2e4f88",
+      "d2c_url": "https://www.razer.com/in-en/streaming/razer-seiren-mini"
+    },
+    {
+      "slug": "blue-yeti-usb",
+      "name": "Blue Yeti USB Condenser Microphone",
+      "brand": "Blue",
+      "category": "microphone",
+      "is_own_brand": false,
+      "price_tier": "premium",
+      "amazon_asin": "B00N1YPXW2",
+      "flipkart_url": "https://www.flipkart.com/blue-yeti-usb-condenser-microphone/p/itmf7c6e0b1e4f77"
+    },
+    {
+      "slug": "maono-au-a04",
+      "name": "Maono AU-A04 USB Condenser Podcast Microphone",
+      "brand": "Maono",
+      "category": "microphone",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B07YMY1GQZ",
+      "flipkart_url": "https://www.flipkart.com/maono-au-a04-usb-condenser-podcast-microphone/p/itmf6b5e9a0e4f66"
+    },
+    {
+      "slug": "ant-esports-wente-220",
+      "name": "Ant Esports Wente 220 USB Condenser Microphone",
+      "brand": "Ant Esports",
+      "category": "microphone",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B091FXWVBN",
+      "flipkart_url": "https://www.flipkart.com/ant-esports-wente-220-usb-condenser-microphone/p/itmf5a4e8b9e4f55"
+    },
+    {
+      "slug": "cosmic-byte-c3070w",
+      "name": "Cosmic Byte C3070W Interstellar Wireless Controller",
+      "brand": "Cosmic Byte",
+      "category": "controller",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B09NKWRMZL",
+      "flipkart_url": "https://www.flipkart.com/cosmic-byte-c3070w-interstellar-wireless-controller/p/itmf4a3e7c8e5b44"
+    },
+    {
+      "slug": "ant-esports-gp310",
+      "name": "Ant Esports GP310 Wired Gamepad",
+      "brand": "Ant Esports",
+      "category": "controller",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B07PF2TTYM",
+      "flipkart_url": "https://www.flipkart.com/ant-esports-gp310-wired-gamepad/p/itmf3b2e6c7e5b33"
+    },
+    {
+      "slug": "redgear-pro-wireless",
+      "name": "RedGear Pro Wireless Gamepad",
+      "brand": "RedGear",
+      "category": "controller",
+      "is_own_brand": false,
+      "price_tier": "budget",
+      "amazon_asin": "B07NTHPCJP",
+      "flipkart_url": "https://www.flipkart.com/redgear-pro-wireless-gamepad/p/itmf2c1e5c6e5b22"
+    },
+    {
+      "slug": "powera-enhanced-wired",
+      "name": "PowerA Enhanced Wired Controller for Xbox",
+      "brand": "PowerA",
+      "category": "controller",
+      "is_own_brand": false,
+      "price_tier": "mid",
+      "amazon_asin": "B07X3STGD4",
+      "flipkart_url": "https://www.flipkart.com/powera-enhanced-wired-controller-xbox/p/itmf1d0e4c5e5b11"
+    },
+    {
+      "slug": "8bitdo-pro-2",
+      "name": "8BitDo Pro 2 Bluetooth Gamepad",
+      "brand": "8BitDo",
+      "category": "controller",
+      "is_own_brand": false,
+      "price_tier": "premium",
+      "amazon_asin": "B08XGGK8VP",
+      "flipkart_url": "https://www.flipkart.com/8bitdo-pro-2-bluetooth-gamepad/p/itmf0e9e3c4e5b00"
+    }
+  ]
+}
