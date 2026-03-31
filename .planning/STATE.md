@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 01-04-PLAN.md (Product Registry)
-last_updated: "2026-03-31T09:47:33.871Z"
+stopped_at: Completed 01-02-PLAN.md
+last_updated: "2026-03-31T09:47:04.102Z"
 last_activity: 2026-03-31
 progress:
   total_phases: 6
   completed_phases: 0
   total_plans: 4
-  completed_plans: 2
+  completed_plans: 1
   percent: 0
 ---
 
@@ -25,8 +25,8 @@ See: .planning/PROJECT.md (updated 2026-03-31)
 
 ## Current Position
 
-Phase: 1 (Infrastructure & Registry) — EXECUTING
-Plan: 2 of 4
+Phase: 1 of 6 (Infrastructure & Registry)
+Plan: 1 of 4 in current phase
 Status: Ready to execute
 Last activity: 2026-03-31
 
@@ -52,7 +52,7 @@ Progress: [░░░░░░░░░░] 0%
 - Trend: -
 
 *Updated after each plan completion*
-| Phase 01 P04 | 12 | 2 tasks | 4 files |
+| Phase 01-infrastructure-registry P02 | 8 | 2 tasks | 5 files |
 
 ## Accumulated Context
 
@@ -65,7 +65,9 @@ Recent decisions affecting current work:
 - All phases: Strict JSON schema extraction per category — free-form AI extraction produces inconsistent field names
 - All phases: Railway for all services — single project with .railway.internal networking; Hobby plan sufficient for all 6 services
 - Phase 3+: No dashboard auth in Phase 1 — internal tool; Supabase RLS restricts anon key to read-only
-- [Phase 01]: Product registry uses config/products.json as single source of truth — adding a product requires only editing this file with no schema or code changes
+- [Phase 01-infrastructure-registry]: Singapore region for Supabase — minimizes latency with Railway services
+- [Phase 01-infrastructure-registry]: JSONB for product specs and reviews — supports category-specific variable structures without schema migrations
+- [Phase 01-infrastructure-registry]: 90-day snapshot retention + 30-day log retention — keeps usage within 500MB Supabase free tier (estimated 324MB max)
 
 ### Pending Todos
 
@@ -77,6 +79,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-31T09:47:33.860Z
-Stopped at: Completed 01-04-PLAN.md (Product Registry)
+Last session: 2026-03-31T09:47:04.088Z
+Stopped at: Completed 01-02-PLAN.md
 Resume file: None

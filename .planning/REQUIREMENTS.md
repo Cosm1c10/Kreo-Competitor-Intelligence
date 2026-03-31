@@ -8,16 +8,16 @@
 ### Infrastructure
 
 - [ ] **INFRA-01**: All Phase 1 Railway services (scraper, Firecrawl, Playwright, Redis) deployed and communicating via .railway.internal
-- [ ] **INFRA-02**: Supabase project configured with products, snapshots, scrape_logs, and scrape_cycles tables with correct indexes and RLS policies
+- [x] **INFRA-02**: Supabase project configured with products, snapshots, scrape_logs, and scrape_cycles tables with correct indexes and RLS policies
 - [ ] **INFRA-03**: Webshare residential proxy configured and verified working with Firecrawl
 - [ ] **INFRA-04**: Firecrawl verified working via manual test scrape request
 - [ ] **INFRA-05**: All secrets stored in Railway environment variables — none hardcoded in source files
 
 ### Product Registry
 
-- [x] **REG-01**: Product registry config file containing all tracked products with unique internal ID, human-readable name, brand, category, own-brand/competitor flag, price tier, and platform URLs
-- [x] **REG-02**: Adding a new product requires only editing the registry file — no schema changes, no code changes
-- [x] **REG-03**: Initial registry populated with Kreo own-brand products and direct competitors across all 7 categories
+- [ ] **REG-01**: Product registry config file containing all tracked products with unique internal ID, human-readable name, brand, category, own-brand/competitor flag, price tier, and platform URLs
+- [ ] **REG-02**: Adding a new product requires only editing the registry file — no schema changes, no code changes
+- [ ] **REG-03**: Initial registry populated with Kreo own-brand products and direct competitors across all 7 categories
 
 ### Scraper Core
 
@@ -45,10 +45,10 @@
 
 ### Data Storage
 
-- [ ] **DATA-01**: Every snapshot stores: product ID, platform, UTC timestamp, title, price (INR), MRP, discount %, rating, review count, availability, bestseller rank, specs (JSONB), top reviews (JSONB), full URL, seller, promo badge, low-confidence flag
-- [ ] **DATA-02**: Scrape log stores: product ID, platform, timestamp, status, error message, duration ms
-- [ ] **DATA-03**: Product registry rows are permanent; snapshots >90 days deleted weekly; logs >30 days deleted weekly
-- [ ] **DATA-04**: Platform supports tracking up to 300 products without architectural changes
+- [x] **DATA-01**: Every snapshot stores: product ID, platform, UTC timestamp, title, price (INR), MRP, discount %, rating, review count, availability, bestseller rank, specs (JSONB), top reviews (JSONB), full URL, seller, promo badge, low-confidence flag
+- [x] **DATA-02**: Scrape log stores: product ID, platform, timestamp, status, error message, duration ms
+- [x] **DATA-03**: Product registry rows are permanent; snapshots >90 days deleted weekly; logs >30 days deleted weekly
+- [x] **DATA-04**: Platform supports tracking up to 300 products without architectural changes
 
 ### Alerting
 
@@ -109,17 +109,17 @@
 | Requirement | Phase | Status |
 |-------------|-------|--------|
 | INFRA-01 | Phase 1 — Infrastructure & Registry | Pending |
-| INFRA-02 | Phase 1 — Infrastructure & Registry | Pending |
+| INFRA-02 | Phase 1 — Infrastructure & Registry | Complete |
 | INFRA-03 | Phase 1 — Infrastructure & Registry | Pending |
 | INFRA-04 | Phase 1 — Infrastructure & Registry | Pending |
 | INFRA-05 | Phase 1 — Infrastructure & Registry | Pending |
-| REG-01 | Phase 1 — Infrastructure & Registry | Complete |
-| REG-02 | Phase 1 — Infrastructure & Registry | Complete |
-| REG-03 | Phase 1 — Infrastructure & Registry | Complete |
-| DATA-01 | Phase 1 — Infrastructure & Registry | Pending |
-| DATA-02 | Phase 1 — Infrastructure & Registry | Pending |
-| DATA-03 | Phase 1 — Infrastructure & Registry | Pending |
-| DATA-04 | Phase 1 — Infrastructure & Registry | Pending |
+| REG-01 | Phase 1 — Infrastructure & Registry | Pending |
+| REG-02 | Phase 1 — Infrastructure & Registry | Pending |
+| REG-03 | Phase 1 — Infrastructure & Registry | Pending |
+| DATA-01 | Phase 1 — Infrastructure & Registry | Complete |
+| DATA-02 | Phase 1 — Infrastructure & Registry | Complete |
+| DATA-03 | Phase 1 — Infrastructure & Registry | Complete |
+| DATA-04 | Phase 1 — Infrastructure & Registry | Complete |
 | SCRAP-01 | Phase 2 — Scraper Core | Pending |
 | SCRAP-02 | Phase 2 — Scraper Core | Pending |
 | SCRAP-03 | Phase 2 — Scraper Core | Pending |
