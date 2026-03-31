@@ -41,7 +41,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 Plans:
 - [ ] 01-01: Railway project setup — provision all Phase 1 services (scraper, Firecrawl, Playwright, Redis), configure .railway.internal networking, set all env vars
-- [ ] 01-02: Supabase schema — create products, snapshots, scrape_logs, scrape_cycles tables with indexes, RLS policies, and storage cleanup job scaffolding
+- [x] 01-02: Supabase schema — create products, snapshots, scrape_logs, scrape_cycles tables with indexes, RLS policies, and storage cleanup job scaffolding
 - [ ] 01-03: Proxy & Firecrawl verification — configure Webshare residential proxies in Firecrawl, run manual test scrape, confirm proxy IP rotation
 - [ ] 01-04: Product registry — define registry JSON schema, populate with Kreo own-brand and competitor products across all 7 categories
 
@@ -148,7 +148,7 @@ Plans:
 
 | Phase | Name | Goal | Key Requirements |
 |-------|------|------|-----------------|
-| 1 | Infrastructure & Registry | Railway + Supabase foundation live, registry populated | INFRA-01–05, REG-01–03, DATA-01–04 |
+| 1 | 1/4 | In Progress|  |
 | 2 | Scraper Core | Automated 6-hour scraper capturing all fields and logging all outcomes | SCRAP-01–10 |
 | 3 | Dashboard | All five views live with intelligence features | DASH-01–06, INTEL-01–04 |
 | 4 | Alerting & Hardening | Telegram alerts firing, all edge cases handled | ALERT-01–06, EDGE-01–08 |
