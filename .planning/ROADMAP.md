@@ -37,7 +37,7 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. The product registry file lists Kreo own-brand and competitor products for all 7 categories; adding a new product requires only editing that file
   4. All secrets (Supabase keys, proxy credentials, Firecrawl API key) are set as Railway environment variables with zero hardcoded values in source
   5. The Supabase schema can accommodate 300 tracked products and their 90-day snapshot history within free-tier storage limits
-**Plans**: TBD
+**Plans**: 4 plans
 
 Plans:
 - [ ] 01-01: Railway project setup — provision all Phase 1 services (scraper, Firecrawl, Playwright, Redis), configure .railway.internal networking, set all env vars
